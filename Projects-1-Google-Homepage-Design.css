@@ -1,0 +1,143 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+section{
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+section header{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px;
+}
+section header ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+section header ul li{
+    list-style: none;
+    margin-left: 20px;
+}
+section header ul li a{
+    color:black;
+    text-decoration: none;
+    font-size: 13px;
+}
+section header ul li button{
+    background-color: #4584ef;
+    border: none;
+    outline: none;
+    padding: 8px 14px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 3px;
+    cursor: pointer;
+}
+section .main{
+    width: 580px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+section .main img{
+    margin-top: -150px;
+}
+section .main .searchbox{
+    position: relative;
+       width: 90%;
+    margin-top: -151px;
+    margin-left:  -120px;   
+}
+section .main .searchbox .search{
+     width: 100%;
+     padding: 13px;
+     padding-left: 45px;
+     padding-right: 60px;
+     border-radius: 30px;
+     border: 1px solid #2186a5;
+     outline: none;
+}
+section .main .searchbox .icons{
+    position: absolute;
+    top: 86px;
+    width: 100%;
+    display: flex;
+    padding: 12px 20px;
+    justify-content: space-between;
+    align-items: center;
+    pointer-events: none;
+}
+section .main .buttons{
+    margin: 25px;
+}
+section .main .buttons button{
+    margin: 0 5px;
+    border-radius: 5px ;
+    padding: 5px 15px;
+    background-color:rgb(245, 247, 247);
+    font-size: 12px;
+    color:rgb(56, 53, 53);
+    border: none;
+    cursor: pointer;
+}
+section .main .buttons button:hover{
+    background-color:rgb(230, 223, 214);
+}
+section .main .lang{
+    margin-top: 5px;
+    font-size: 10px;  
+}
+section .footer{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: aliceblue;
+}
+section .footer .row{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid rgba(0,0, 0, 0.05);
+}
+section .footer .row ul{
+    display: flex;
+}
+section .footer .row ul li{
+    list-style: none;
+}
+section .footer .row ul li a{
+   text-decoration: none;
+   color: rgb(71, 69, 69);
+   font-size: 12px;
+  margin-right: 10px;
+}
+section header ul li img:hover{
+    background-color:rgb(219, 212, 212);
+    border-radius: 25%;
+}
+section .lang a{
+    /* font-size: 13px; */
+    text-decoration: none;
+}
+section header ul li a:hover{
+     text-decoration:underline;
+}
+section .main .lang a:hover{
+   text-decoration:underline;  
+}
+section .footer .row ul li a:hover{
+    text-decoration:underline;
+}
